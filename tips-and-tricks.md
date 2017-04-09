@@ -1,5 +1,3 @@
-# Tips and/or Tricks
-
 I'll try to at least start putting some thoughts in here soon.
 
 I have created this project:
