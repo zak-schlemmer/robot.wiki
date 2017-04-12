@@ -1,0 +1,1 @@
+This page will be mostly geared towards osx and the docker-sync require for it.
