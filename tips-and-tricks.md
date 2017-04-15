@@ -14,7 +14,7 @@ You MUST put a `/` after the `.robot` URL in chrome, or it thinks you want to se
 
 `my-site.robot/`
 
-(this is because .robot is not a TLD)
+(this is because .robot is not a valid TLD)
 
 Firefox doesn't seem to care.
 
