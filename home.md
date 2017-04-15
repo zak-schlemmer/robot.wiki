@@ -1,4 +1,10 @@
-Most things are found in the 'tips and tricks' page for now.
+Hello!
 
-I will be developing this area further very soon.
+Thank you for visiting the robot wiki!
+
+step #1 - create:
+
+`robot build wiki-documentation`
+
+.... until that day....  you'll be waiting on humans to do so :(
 
