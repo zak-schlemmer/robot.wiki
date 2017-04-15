@@ -1,4 +1,4 @@
-I'll try to start putting some thoughts in here soon.
+I'll try to start putting more things in here soon.
 
 I have created this project:
 
