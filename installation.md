@@ -1,5 +1,14 @@
 ### This page will be mostly geared towards osx and the docker-sync require for it.
 
+Docker for Mac doesn't do mounted volumes the way linux does.  It slows everything down about 10 fold.
+
+Therefore, the following OSX specific requirements will be needed to work around that fact:
+
+* unison
+* unison-fsmonitor
+* fswatch
+* docker-sync
+
 This is close to what has to be done to fulfill the osx docker-sync requirement for local file systems:
 
 ***
@@ -24,4 +33,4 @@ This is close to what has to be done to fulfill the osx docker-sync requirement 
 
 You may have to `sudo` additional things in that list, or manually manipulate your ruby gems.
 
-If you don't want homebrew on the machine, you can also get the needed items with other osx package managers.
+I have removed the installs of these items from robot, so if you are experiencing sync issues; it might be due to one of the listed requirements not working correctly.
