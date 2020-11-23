@@ -1,1 +1,0 @@
-checkout [zachery.schlemmer.website](https://zachery.schlemmer.website) to learn more about the author of robot 
